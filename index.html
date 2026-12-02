@@ -1,0 +1,1225 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>瓜皮小说网_免费网络小说在线阅读_玄幻都市言情完本榜</title>
+<meta name="description" content="瓜皮小说网提供玄幻、都市、言情、历史、科幻等分类网络小说的在线阅读与完本榜单，收录本周新上架章节、追更提醒、书单推荐与读者评论，适合追更读者与找书新手筛选。">
+<meta name="keywords" content="网络小说在线阅读,玄幻小说榜单,都市言情完本,小说追更提醒,书单推荐">
+<style>
+:root{
+  --bg:#f5f6f2;
+  --panel:#ffffff;
+  --ink:#1c2321;
+  --ink-2:#4a5551;
+  --ink-3:#7b8783;
+  --line:#e2e6e0;
+  --line-2:#cfd6ce;
+  --brand:#1f7a4d;
+  --brand-d:#155c39;
+  --brand-l:#e6f2ea;
+  --accent:#c8552b;
+  --accent-l:#fbeee8;
+  --gold:#b8891f;
+  --radius:12px;
+  --radius-s:8px;
+  --shadow:0 1px 2px rgba(28,35,33,.05),0 6px 18px rgba(28,35,33,.06);
+  --shadow-s:0 1px 2px rgba(28,35,33,.06);
+  --font:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  --serif:"Songti SC","Noto Serif SC",Georgia,serif;
+  --bar-h:36px;
+  --head-h:62px;
+  --stick:calc(var(--bar-h) + var(--head-h));
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;background:var(--bg);color:var(--ink);
+  font-family:var(--font);font-size:15px;line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+h1,h2,h3,h4{margin:0;line-height:1.35;font-weight:700}
+p{margin:0 0 .8em}
+ul,ol{margin:0;padding:0;list-style:none}
+:focus-visible{outline:2px solid var(--brand);outline-offset:2px;border-radius:4px}
+section[id],div[id]{scroll-margin-top:calc(var(--stick) + 14px)}
+
+/* ---------- 吸顶公告条 ---------- */
+.notice-bar{
+  position:sticky;top:0;z-index:60;height:var(--bar-h);
+  background:linear-gradient(90deg,var(--brand-d),var(--brand));
+  color:#eaf5ee;font-size:12.5px;display:flex;align-items:center;
+  overflow:hidden;
+}
+.notice-inner{
+  width:100%;max-width:1360px;margin:0 auto;padding:0 16px;
+  display:flex;align-items:center;gap:10px;
+}
+.notice-tag{
+  flex:none;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);
+  padding:1px 7px;border-radius:999px;font-size:11px;letter-spacing:.5px;
+}
+.notice-text{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.notice-text b{color:#ffd9a8;font-weight:600}
+.notice-more{margin-left:auto;flex:none;font-size:12px;opacity:.85;border-bottom:1px dashed rgba(255,255,255,.5)}
+.notice-more:hover{opacity:1}
+
+/* ---------- 页头 ---------- */
+.site-head{
+  position:sticky;top:var(--bar-h);z-index:55;height:var(--head-h);
+  background:rgba(255,255,255,.94);backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.head-inner{
+  max-width:1360px;margin:0 auto;padding:0 16px;height:100%;
+  display:flex;align-items:center;gap:18px;
+}
+.brand{display:flex;align-items:center;gap:9px;flex:none}
+.brand-mark{width:34px;height:34px;flex:none}
+.brand-text{font-size:19px;font-weight:800;letter-spacing:.5px;white-space:nowrap}
+.brand-text em{font-style:normal;color:var(--brand)}
+.head-nav{display:flex;gap:2px;overflow:auto;scrollbar-width:none}
+.head-nav::-webkit-scrollbar{display:none}
+.head-nav a{
+  padding:6px 10px;border-radius:var(--radius-s);font-size:14px;color:var(--ink-2);
+  white-space:nowrap;
+}
+.head-nav a:hover{background:var(--brand-l);color:var(--brand-d)}
+.head-tools{margin-left:auto;display:flex;align-items:center;gap:8px;flex:none}
+.search-box{position:relative;display:flex;align-items:center}
+.search-box input{
+  width:170px;padding:7px 10px 7px 30px;font-size:13px;font-family:inherit;
+  border:1px solid var(--line-2);border-radius:999px;background:#fbfcf9;color:var(--ink);
+  transition:width .2s,border-color .2s;
+}
+.search-box input:focus{width:210px;border-color:var(--brand);outline:none;background:#fff}
+.search-box svg{position:absolute;left:9px;width:14px;height:14px;color:var(--ink-3);pointer-events:none}
+.btn-ghost{
+  font-size:13px;padding:6px 13px;border-radius:999px;border:1px solid var(--line-2);
+  color:var(--ink-2);background:#fff;white-space:nowrap;
+}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-d)}
+.btn-solid{
+  font-size:13px;padding:7px 15px;border-radius:999px;background:var(--brand);
+  color:#fff;border:1px solid var(--brand);white-space:nowrap;
+}
+.btn-solid:hover{background:var(--brand-d)}
+
+/* 搜索结果面板 */
+.search-panel{
+  position:absolute;top:calc(100% + 8px);right:0;width:300px;max-height:330px;overflow:auto;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow);padding:6px;display:none;z-index:70;
+}
+.search-panel.open{display:block}
+.search-panel .sp-empty{padding:14px 10px;font-size:13px;color:var(--ink-3);text-align:center}
+.search-panel a{
+  display:block;padding:7px 9px;border-radius:6px;font-size:13.5px;
+}
+.search-panel a:hover{background:var(--brand-l)}
+.search-panel a span{display:block;font-size:11.5px;color:var(--ink-3)}
+.search-panel a mark{background:#ffeec2;color:inherit;padding:0 1px}
+
+/* ---------- 布局容器 ---------- */
+.wrap{max-width:1360px;margin:0 auto;padding:0 16px}
+.layout{
+  display:grid;grid-template-columns:184px minmax(0,1fr) 268px;
+  gap:26px;align-items:start;padding-top:24px;
+}
+.stick-side{position:sticky;top:calc(var(--stick) + 16px)}
+
+/* ---------- 首屏 ---------- */
+.hero{
+  position:relative;overflow:hidden;border-radius:16px;
+  background:
+    radial-gradient(900px 320px at 88% -30%,rgba(31,122,77,.16),transparent 70%),
+    linear-gradient(155deg,#ffffff 0%,#f2f7f1 62%,#e9f2ea 100%);
+  border:1px solid var(--line);
+  padding:34px 34px 30px;
+  box-shadow:var(--shadow-s);
+}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1fr) 268px;gap:30px;align-items:center}
+.hero-kicker{
+  display:inline-flex;align-items:center;gap:7px;font-size:12.5px;color:var(--brand-d);
+  background:var(--brand-l);border:1px solid #cfe6d8;padding:3px 11px;border-radius:999px;
+  margin-bottom:14px;font-weight:600;
+}
+.hero-kicker i{width:6px;height:6px;border-radius:50%;background:var(--brand);display:block}
+.hero h1{
+  font-size:40px;letter-spacing:1px;font-family:var(--serif);color:#12352a;
+  margin-bottom:12px;
+}
+.hero-desc{font-size:15px;color:var(--ink-2);max-width:52ch;margin-bottom:18px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:20px}
+.hero-actions .btn-solid,.hero-actions .btn-ghost{padding:9px 20px;font-size:14px}
+.hero-stats{display:flex;flex-wrap:wrap;gap:22px;border-top:1px dashed var(--line-2);padding-top:16px}
+.hero-stats div{font-size:12.5px;color:var(--ink-3)}
+.hero-stats b{display:block;font-size:20px;color:var(--ink);font-family:var(--serif);line-height:1.3}
+.hero-art{position:relative;height:230px}
+.hero-art svg{width:100%;height:100%}
+
+/* ---------- 左频道栏 ---------- */
+.side-card{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow-s);overflow:hidden;
+}
+.side-card + .side-card{margin-top:16px}
+.side-title{
+  font-size:12.5px;letter-spacing:1.4px;color:var(--ink-3);font-weight:700;
+  padding:13px 15px 9px;text-transform:uppercase;
+}
+.chan-list{padding:0 7px 9px}
+.chan-list a{
+  display:flex;align-items:center;justify-content:space-between;gap:8px;
+  padding:8px 9px;border-radius:7px;font-size:14px;color:var(--ink-2);
+}
+.chan-list a:hover{background:var(--brand-l);color:var(--brand-d)}
+.chan-list a.on{background:var(--brand);color:#fff}
+.chan-list a.on small{color:#cfe9db}
+.chan-list small{font-size:11px;color:var(--ink-3);font-variant-numeric:tabular-nums}
+
+/* ---------- 主栏通用板块 ---------- */
+.block{margin-bottom:30px}
+.block-head{display:flex;align-items:baseline;gap:12px;margin-bottom:14px;flex-wrap:wrap}
+.block-head h2{
+  font-size:20px;font-family:var(--serif);letter-spacing:.5px;position:relative;
+  padding-left:13px;
+}
+.block-head h2::before{
+  content:"";position:absolute;left:0;top:5px;bottom:5px;width:4px;border-radius:2px;
+  background:linear-gradient(var(--brand),#5bab7d);
+}
+.block-head .sub{font-size:12.5px;color:var(--ink-3)}
+.block-head .more{margin-left:auto;font-size:12.5px;color:var(--brand-d);border-bottom:1px dashed #a9cfba}
+
+/* 概览 */
+.overview{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:22px 24px;box-shadow:var(--shadow-s);font-size:14.5px;color:var(--ink-2);
+}
+.overview p:last-child{margin-bottom:0}
+.overview strong{color:var(--ink)}
+.ov-tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:14px}
+.tag{
+  font-size:12px;padding:3px 10px;border-radius:999px;background:#f1f5f0;
+  border:1px solid var(--line-2);color:var(--ink-2);white-space:nowrap;
+}
+.tag.b{background:var(--brand-l);border-color:#cfe6d8;color:var(--brand-d)}
+.tag.a{background:var(--accent-l);border-color:#f3d6c9;color:#a8441f}
+
+/* 精选卡片 */
+.card-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}
+.book-card{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow-s);display:flex;flex-direction:column;
+  transition:transform .18s,box-shadow .18s,border-color .18s;
+}
+.book-card:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:#c6dccd}
+.book-card img{width:100%;height:112px;object-fit:cover;background:#eef2ec}
+.bc-body{padding:12px 13px 14px;display:flex;flex-direction:column;gap:7px;flex:1}
+.bc-type{font-size:11px;font-weight:700;color:var(--brand-d);letter-spacing:.5px}
+.bc-title{font-size:15px;font-weight:700;line-height:1.4}
+.bc-desc{font-size:12.8px;color:var(--ink-2);line-height:1.65;flex:1}
+.bc-tags{display:flex;flex-wrap:wrap;gap:5px}
+.bc-tags .tag{font-size:11px;padding:1px 7px}
+.bc-meta{
+  display:flex;justify-content:space-between;font-size:11.5px;color:var(--ink-3);
+  border-top:1px dashed var(--line);padding-top:8px;font-variant-numeric:tabular-nums;
+}
+.bc-meta b{color:var(--accent);font-weight:700}
+
+/* 更新流 */
+.feed{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow-s);overflow:hidden;
+}
+.feed li{display:flex;gap:12px;padding:11px 16px;border-top:1px solid #eef1ec;align-items:baseline}
+.feed li:first-child{border-top:none}
+.feed .fi-name{font-size:14px;font-weight:600;flex:none;min-width:120px}
+.feed .fi-name a:hover{color:var(--brand-d);text-decoration:underline}
+.feed .fi-note{font-size:13px;color:var(--ink-2);flex:1;min-width:0}
+.feed .fi-time{font-size:11.5px;color:var(--ink-3);flex:none;font-variant-numeric:tabular-nums}
+.pill{font-size:10.5px;padding:1px 6px;border-radius:4px;background:var(--accent-l);color:#a8441f;flex:none}
+
+/* 分类入口 */
+.cat-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:11px}
+.cat-item{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-s);
+  padding:12px 13px;display:block;box-shadow:var(--shadow-s);transition:.16s;
+}
+.cat-item:hover{border-color:var(--brand);background:#fbfdfa}
+.cat-item b{display:block;font-size:14.5px;margin-bottom:3px}
+.cat-item span{font-size:11.5px;color:var(--ink-3);display:block;line-height:1.55}
+
+/* 深度解析 */
+.deep{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:26px 28px;box-shadow:var(--shadow-s);font-size:14.5px;color:#37413d;
+}
+.deep h3{font-size:16.5px;font-family:var(--serif);margin:22px 0 9px;color:#14382b}
+.deep h3:first-child{margin-top:0}
+.deep p{margin-bottom:.85em}
+.deep ul{margin:0 0 12px;padding-left:0}
+.deep ul li{position:relative;padding-left:16px;margin-bottom:6px;font-size:14px;color:var(--ink-2)}
+.deep ul li::before{content:"";position:absolute;left:2px;top:10px;width:5px;height:5px;border-radius:50%;background:#8cc0a2}
+.deep .quote{
+  border-left:3px solid var(--brand);background:#f7faf6;padding:11px 15px;
+  font-size:13.5px;color:var(--ink-2);border-radius:0 8px 8px 0;margin:14px 0;
+}
+
+/* 体验指南 - 编号步骤 */
+.steps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}
+.step{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:16px 17px;box-shadow:var(--shadow-s);display:flex;gap:13px;
+}
+.step-n{
+  flex:none;width:28px;height:28px;border-radius:50%;background:var(--brand);color:#fff;
+  display:grid;place-items:center;font-size:13.5px;font-weight:700;font-family:var(--serif);
+}
+.step h4{font-size:14.5px;margin-bottom:4px}
+.step p{font-size:13px;color:var(--ink-2);margin:0;line-height:1.68}
+
+/* FAQ */
+.faq{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-s)}
+.faq details{border-top:1px solid #eef1ec}
+.faq details:first-child{border-top:none}
+.faq summary{
+  padding:13px 17px;font-size:14.2px;font-weight:600;cursor:pointer;list-style:none;
+  display:flex;justify-content:space-between;gap:12px;align-items:center;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{
+  content:"+";font-size:17px;color:var(--brand);font-weight:400;flex:none;line-height:1;
+}
+.faq details[open] summary::after{content:"–"}
+.faq summary:hover{background:#fafcf9}
+.faq .ans{padding:0 17px 15px;font-size:13.6px;color:var(--ink-2);line-height:1.75}
+
+/* 评论 */
+.cmt-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.cmt{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-s);
+  padding:13px 15px;box-shadow:var(--shadow-s);
+}
+.cmt-top{display:flex;align-items:center;gap:8px;margin-bottom:6px}
+.avatar{
+  width:24px;height:24px;border-radius:50%;flex:none;display:grid;place-items:center;
+  font-size:11.5px;font-weight:700;color:#fff;
+}
+.cmt-name{font-size:12.8px;font-weight:600;color:var(--ink)}
+.cmt-on{font-size:11px;color:var(--brand-d);background:var(--brand-l);padding:1px 7px;border-radius:4px;margin-left:auto;white-space:nowrap}
+.cmt p{font-size:13.2px;color:var(--ink-2);margin:0;line-height:1.7}
+.cmt .stars{color:var(--gold);font-size:11.5px;letter-spacing:1px}
+
+/* 资讯 */
+.news li{
+  display:flex;gap:15px;background:var(--panel);border:1px solid var(--line);
+  border-radius:var(--radius);padding:12px;margin-bottom:11px;box-shadow:var(--shadow-s);
+}
+.news img{width:104px;height:70px;object-fit:cover;border-radius:7px;flex:none;background:#eef2ec}
+.news .n-body{min-width:0}
+.news h4{font-size:14.2px;margin-bottom:3px}
+.news h4 a:hover{color:var(--brand-d)}
+.news .n-date{font-size:11.5px;color:var(--ink-3);font-variant-numeric:tabular-nums}
+.news p{font-size:12.8px;color:var(--ink-2);margin:4px 0 0;line-height:1.65}
+
+/* 相关推荐 */
+.rel-tags{display:flex;flex-wrap:wrap;gap:8px}
+.rel-tags a{
+  font-size:13px;padding:6px 13px;border-radius:999px;background:var(--panel);
+  border:1px solid var(--line-2);color:var(--ink-2);box-shadow:var(--shadow-s);
+}
+.rel-tags a:hover{border-color:var(--brand);color:var(--brand-d);background:#fbfdfa}
+
+/* 榜单 */
+.rank{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-s)}
+.rank li{display:flex;gap:11px;align-items:center;padding:10px 15px;border-top:1px solid #eef1ec}
+.rank li:first-child{border-top:none}
+.rank .rk{
+  width:20px;flex:none;font-family:var(--serif);font-size:15px;font-weight:700;color:var(--ink-3);
+  text-align:center;font-variant-numeric:tabular-nums;
+}
+.rank li:nth-child(1) .rk{color:#c8552b}
+.rank li:nth-child(2) .rk{color:#b8891f}
+.rank li:nth-child(3) .rk{color:#1f7a4d}
+.rank .rk-name{font-size:13.8px;font-weight:600;flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.rank .rk-score{font-size:12px;color:var(--ink-3);flex:none;font-variant-numeric:tabular-nums}
+.rank .rk-bar{width:52px;height:4px;border-radius:2px;background:#eef1ec;flex:none;overflow:hidden}
+.rank .rk-bar i{display:block;height:100%;background:linear-gradient(90deg,#7fc0a0,var(--brand))}
+
+/* ---------- 右辅助栏 ---------- */
+.aside-h{
+  font-size:13px;font-weight:700;letter-spacing:.5px;padding:13px 15px 10px;
+  border-bottom:1px solid #eef1ec;display:flex;align-items:center;gap:7px;
+}
+.aside-h::before{content:"";width:3px;height:13px;border-radius:2px;background:var(--brand)}
+.aside-body{padding:11px 15px 15px}
+.mini-list li{padding:7px 0;border-top:1px dashed #eef1ec;font-size:13px}
+.mini-list li:first-child{border-top:none;padding-top:0}
+.mini-list a{color:var(--ink-2)}
+.mini-list a:hover{color:var(--brand-d)}
+.mini-list .m-note{display:block;font-size:11.5px;color:var(--ink-3);margin-top:1px}
+.hot-num{
+  display:inline-block;width:17px;font-size:11.5px;color:var(--ink-3);
+  font-variant-numeric:tabular-nums;font-weight:700;
+}
+.hot-num.top{color:var(--accent)}
+.aside-note{font-size:12px;color:var(--ink-3);line-height:1.7}
+.author-card{display:flex;gap:11px;align-items:center;padding:12px 15px;border-top:1px solid #eef1ec}
+.author-card:first-child{border-top:none}
+.author-av{
+  width:34px;height:34px;border-radius:9px;flex:none;display:grid;place-items:center;
+  font-family:var(--serif);font-weight:700;color:#fff;font-size:14px;
+}
+.author-card b{font-size:13.2px;display:block}
+.author-card span{font-size:11.5px;color:var(--ink-3);display:block;line-height:1.5}
+
+/* ---------- 页尾 ---------- */
+.site-foot{
+  margin-top:44px;background:#16302a;color:#b9c9c2;font-size:13px;
+}
+.foot-inner{max-width:1360px;margin:0 auto;padding:38px 16px 26px}
+.foot-top{display:grid;grid-template-columns:1.4fr repeat(3,1fr);gap:30px;padding-bottom:26px;border-bottom:1px solid #27453c}
+.foot-brand .brand-text{color:#fff;font-size:18px}
+.foot-brand p{margin-top:11px;font-size:12.6px;color:#8fa79e;line-height:1.8;max-width:34ch}
+.foot-col h5{font-size:12.5px;color:#fff;letter-spacing:1px;margin-bottom:11px;font-weight:700}
+.foot-col li{margin-bottom:7px}
+.foot-col a{font-size:12.6px;color:#9db3ab}
+.foot-col a:hover{color:#fff}
+.foot-bottom{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;padding-top:18px;font-size:12px;color:#7e948c}
+.foot-bottom p{margin:0}
+.foot-bottom .fb-links{display:flex;flex-wrap:wrap;gap:14px}
+
+/* ---------- 响应式 ---------- */
+@media (max-width:1180px){
+  .layout{grid-template-columns:170px minmax(0,1fr);}
+  .aside-col{grid-column:1 / -1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:start}
+  .aside-col .stick-side{position:static}
+  .aside-col .side-card + .side-card{margin-top:0}
+  .card-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .hero h1{font-size:34px}
+}
+@media (max-width:1024px){
+  .layout{grid-template-columns:minmax(0,1fr);gap:20px}
+  .chan-col{order:1}
+  .main-col{order:2}
+  .aside-col{order:3;grid-template-columns:repeat(2,minmax(0,1fr))}
+  .chan-col .stick-side{position:static}
+  .chan-list{display:flex;flex-wrap:wrap;gap:5px;padding:0 10px 11px}
+  .chan-list a{width:auto;border:1px solid var(--line);padding:5px 12px;font-size:13px;gap:6px}
+  .chan-list a small{display:none}
+  .hero-grid{grid-template-columns:minmax(0,1fr)}
+  .hero-art{display:none}
+  .hero h1{font-size:32px}
+  .head-nav{display:none}
+  .news img{width:88px;height:62px}
+}
+@media (max-width:740px){
+  .wrap{padding:0 13px}
+  .head-inner{gap:10px;padding:0 13px}
+  .brand-text{font-size:17px}
+  .brand-mark{width:29px;height:29px}
+  .search-box input{width:110px;padding:6px 8px 6px 27px;font-size:12.5px}
+  .search-box input:focus{width:140px}
+  .search-panel{width:min(300px,calc(100vw - 26px))}
+  .btn-ghost{display:none}
+  .hero{padding:24px 19px 22px}
+  .hero h1{font-size:27px}
+  .hero-stats{gap:16px}
+  .hero-stats b{font-size:17px}
+  .card-grid{grid-template-columns:minmax(0,1fr)}
+  .cat-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .steps{grid-template-columns:minmax(0,1fr)}
+  .cmt-grid{grid-template-columns:minmax(0,1fr)}
+  .aside-col{grid-template-columns:minmax(0,1fr)}
+  .feed li{flex-wrap:wrap;gap:3px 10px;padding:10px 13px}
+  .feed .fi-name{min-width:0}
+  .feed .fi-time{margin-left:auto}
+  .news li{gap:11px;padding:10px}
+  .news img{width:74px;height:56px}
+  .deep,.overview{padding:19px 17px}
+  .foot-top{grid-template-columns:1fr 1fr;gap:22px}
+  .foot-brand{grid-column:1 / -1}
+  .notice-tag{display:none}
+  .notice-more{display:none}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<!-- 吸顶公告条 -->
+<div class="notice-bar" role="region" aria-label="站点公告">
+  <div class="notice-inner">
+    <span class="notice-tag">更新</span>
+    <span class="notice-text">本周新增 <b>1,284</b> 章：<b>《雾港夜航》</b>第 26 章已上线，《剑起青芜》完本番外放出，<b>都市异闻榜</b>刷新至 11 月 29 日</span>
+    <a class="notice-more" href="#latest">查看全部更新</a>
+  </div>
+</div>
+
+<!-- 吸顶页头 -->
+<header class="site-head">
+  <div class="head-inner">
+    <a class="brand" href="#top" aria-label="瓜皮小说网 首页">
+      <svg class="brand-mark" viewBox="0 0 40 40" role="img" aria-label="瓜皮小说网标志">
+        <defs>
+          <linearGradient id="gm" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#2c9c65"/>
+            <stop offset="1" stop-color="#14563a"/>
+          </linearGradient>
+        </defs>
+        <rect x="1" y="1" width="38" height="38" rx="11" fill="url(#gm)"/>
+        <path d="M10 24c0-6.6 4.5-11 10-11s10 4.4 10 11" fill="none" stroke="#eaf7ef" stroke-width="2.4" stroke-linecap="round"/>
+        <path d="M14 26.5h12" stroke="#bfe6ce" stroke-width="2.2" stroke-linecap="round"/>
+        <circle cx="15.6" cy="20.4" r="1.5" fill="#eaf7ef"/>
+        <circle cx="24.4" cy="20.4" r="1.5" fill="#eaf7ef"/>
+        <path d="M17.6 24.2c1.6 1.1 3.2 1.1 4.8 0" fill="none" stroke="#bfe6ce" stroke-width="1.8" stroke-linecap="round"/>
+      </svg>
+      <span class="brand-text">瓜皮<em>小说网</em></span>
+    </a>
+
+    <nav class="head-nav" aria-label="主导航">
+      <a href="#overview">站内概览</a>
+      <a href="#featured">精选书目</a>
+      <a href="#latest">最新章节</a>
+      <a href="#category">分类频道</a>
+      <a href="#deep">深度解析</a>
+      <a href="#guide">阅读路径</a>
+      <a href="#faq">常见问答</a>
+      <a href="#rank">完本榜</a>
+    </nav>
+
+    <div class="head-tools">
+      <div class="search-box">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M16.5 16.5 21 21" stroke-linecap="round"/></svg>
+        <input id="siteSearch" type="search" placeholder="搜书名 / 类型 / 作者" aria-label="站内搜索书名、类型或作者" autocomplete="off">
+        <div class="search-panel" id="searchPanel" role="listbox" aria-label="搜索结果"></div>
+      </div>
+      <a class="btn-ghost" href="#rank">完本榜</a>
+      <a class="btn-solid" href="#featured">开始找书</a>
+    </div>
+  </div>
+</header>
+
+<div class="wrap" id="top">
+  <!-- 首屏 -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="hero-grid">
+      <div>
+        <span class="hero-kicker"><i></i>连载 · 完本 · 免费试读</span>
+        <h1 id="heroTitle">瓜皮小说网</h1>
+        <p class="hero-desc">收录玄幻、都市、言情、历史、科幻、悬疑六大主频道的中文网络小说，按章节更新节奏组织书架：新章提醒、完本筛选、字数与更新频率对照、读者实测评论，帮你判断一本连载值不值得追下去。</p>
+        <div class="hero-actions">
+          <a class="btn-solid" href="#featured">浏览本周精选 9 本</a>
+          <a class="btn-ghost" href="#latest">看 12 条最新更新</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>23,860</b>在架书目</div>
+          <div><b>1,284</b>本周新增章节</div>
+          <div><b>6</b>主分类频道</div>
+          <div><b>11/29</b>榜单更新日</div>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <svg viewBox="0 0 268 230" role="img" aria-label="书架与翻开的书页插画">
+          <rect x="6" y="26" width="256" height="178" rx="14" fill="#ffffff" stroke="#dbe6dc"/>
+          <rect x="20" y="42" width="22" height="112" rx="3" fill="#2c9c65"/>
+          <rect x="46" y="54" width="18" height="100" rx="3" fill="#8cc0a2"/>
+          <rect x="68" y="36" width="24" height="118" rx="3" fill="#c8552b" opacity=".82"/>
+          <rect x="96" y="62" width="16" height="92" rx="3" fill="#b8891f" opacity=".7"/>
+          <rect x="20" y="158" width="92" height="7" rx="3.5" fill="#d7e4d9"/>
+          <path d="M132 62c14-8 30-8 46 0v96c-16-8-32-8-46 0z" fill="#eaf5ee" stroke="#a9cfba" stroke-width="1.6"/>
+          <path d="M178 62c14-8 30-8 46 0v96c-16-8-32-8-46 0z" fill="#f7fbf6" stroke="#a9cfba" stroke-width="1.6"/>
+          <path d="M132 62v96" stroke="#a9cfba" stroke-width="1.6"/>
+          <path d="M146 80h20M146 92h20M146 104h14M192 80h20M192 92h20M192 104h14" stroke="#bfd9c8" stroke-width="2.4" stroke-linecap="round"/>
+          <circle cx="228" cy="42" r="13" fill="#e6f2ea" stroke="#a9cfba"/>
+          <path d="M223 42.5l3.4 3.4 6.4-7" fill="none" stroke="#1f7a4d" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+          <rect x="20" y="176" width="204" height="6" rx="3" fill="#e2e6e0"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- 三栏布局 -->
+  <div class="layout">
+
+    <!-- 左：频道索引 -->
+    <aside class="chan-col" aria-label="频道索引">
+      <div class="stick-side">
+        <div class="side-card">
+          <div class="side-title">频道索引</div>
+          <nav class="chan-list" aria-label="分类频道">
+            <a href="#category" class="on">玄幻奇幻 <small>4,120</small></a>
+            <a href="#category">都市异闻 <small>5,340</small></a>
+            <a href="#category">言情婚恋 <small>6,210</small></a>
+            <a href="#category">历史架空 <small>2,980</small></a>
+            <a href="#category">科幻末世 <small>1,760</small></a>
+            <a href="#category">悬疑推理 <small>2,140</small></a>
+            <a href="#category">武侠仙侠 <small>1,310</small></a>
+            <a href="#category">轻小说 <small>900</small></a>
+          </nav>
+        </div>
+        <div class="side-card">
+          <div class="side-title">快捷入口</div>
+          <nav class="chan-list" aria-label="快捷入口">
+            <a href="#rank">完本榜</a>
+            <a href="#latest">今日更新</a>
+            <a href="#guide">新手选书</a>
+            <a href="#comments">读者评论</a>
+          </nav>
+        </div>
+      </div>
+    </aside>
+
+    <!-- 中：主内容 -->
+    <main class="main-col">
+
+      <!-- 1. 主题领域概览 -->
+      <section class="block" id="overview">
+        <div class="block-head">
+          <h2>网络小说阅读领域概览</h2>
+          <span class="sub">六大主频道 · 连载与完本并存</span>
+        </div>
+        <div class="overview">
+          <p>中文网络小说按内容方向大致分为几大块：<strong>玄幻奇幻</strong>重世界观与升级体系，读的是设定推进和境界突破；<strong>都市异闻</strong>把职场、市井与超自然缝合，靠悬念与日常感取胜；<strong>言情婚恋</strong>以关系推进为主线，看重情绪节奏与人物弧光；<strong>历史架空</strong>考据与权谋并行；<strong>科幻末世</strong>偏硬设定与生存策略；<strong>悬疑推理</strong>则强调线索闭环与反转密度。</p>
+          <p>不同方向的更新节奏差别很大：玄幻类日更两章较常见，单章 2500—3500 字；都市与言情多为日更一章 3000 字左右，周末加更；悬疑向更新较慢，单章信息量大，等更时更适合回看前文伏笔。完本作品的优势在于可一次性读完，缺点是缺少追更时的讨论氛围；连载作品能跟着读者社区一起猜走向，但存在断更风险。</p>
+          <p>当前值得关注的是中短篇完结潮：不少作者把 60—120 万字的作品一次性放出全本，节奏紧凑、没有注水章节，对第一次接触网络小说的读者更友好。同时，双男主、群像权谋、无限流副本这几类结构在 2026 年下半年的新书里明显增多。</p>
+          <div class="ov-tags">
+            <span class="tag b">玄幻升级流</span>
+            <span class="tag b">都市异闻</span>
+            <span class="tag">群像权谋</span>
+            <span class="tag">无限流副本</span>
+            <span class="tag a">中短篇完本</span>
+            <span class="tag">双男主</span>
+            <span class="tag">追更节奏</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. 精选内容推荐 -->
+      <section class="block" id="featured">
+        <div class="block-head">
+          <h2>本周精选书目</h2>
+          <span class="sub">9 本 · 按题材分布</span>
+          <a class="more" href="#rank">看完本榜</a>
+        </div>
+        <div class="card-grid">
+
+          <article class="book-card">
+            <img src="https://picsum.photos/seed/gpxs-xuanhuan01/400/300" width="400" height="300" loading="lazy" alt="玄幻小说《雾港夜航》封面：雾中港口与灯火">
+            <div class="bc-body">
+              <span class="bc-type">玄幻奇幻</span>
+              <h3 class="bc-title">雾港夜航</h3>
+              <p class="bc-desc">雾港每逢月圆会浮起一座不存在于地图的岛，主角靠一本残缺航海日志登岛。看点在世界规则逐层揭示，前 30 章几乎每章补一个新设定。</p>
+              <div class="bc-tags"><span class="tag">世界观流</span><span class="tag">航海</span><span class="tag">慢热</span></div>
+              <div class="bc-meta"><span>连载 · 第 26 章</span><span><b>9.1</b> 分</span></div>
+            </div>
+          </article>
+
+          <article class="book-card">
+            <img src="https://picsum.photos/seed/gpxs-dushi02/400/300" width="400" height="300" loading="lazy" alt="都市小说《旧城第七码头》封面：夜色中的码头吊机">
+            <div class="bc-body">
+              <span class="bc-type">都市异闻</span>
+              <h3 class="bc-title">旧城第七码头</h3>
+              <p class="bc-desc">拆迁办职员白天跑手续，夜里接一份给“非人住户”做登记的临时工。市井气足，怪谈不吓人，适合想看不那么压抑的都市异闻。</p>
+              <div class="bc-tags"><span class="tag">市井怪谈</span><span class="tag">轻松向</span><span class="tag">单元剧</span></div>
+              <div class="bc-meta"><span>连载 · 第 118 章</span><span><b>8.7</b> 分</span></div>
+            </div>
+          </article>
+
+          <article class="book-card">
+            <img src="https://picsum.photos/seed/gpxs-yanqing03/400/300" width="400" height="300" loading="lazy" alt="言情小说《晚风不许迟到》封面：黄昏窗台与两杯茶">
+            <div class="bc-body">
+              <span class="bc-type">言情婚恋</span>
+              <h3 class="bc-title">晚风不许迟到</h3>
+              <p class="bc-desc">高中同学十年后在一场暴雨里重逢，男方是急诊科医生。节奏偏生活流，冲突不靠误会堆叠，靠两人时间表对不上推进。</p>
+              <div class="bc-tags"><span class="tag">久别重逢</span><span class="tag">现实向</span><span class="tag">双视角</span></div>
+              <div class="bc-meta"><span>完本 · 68 万字</span><span><b>8.9</b> 分</span></div>
+            </div>
+          </article>
+
+          <article class="book-card">
+            <img src="https://picsum.photos/seed/gpxs-lishi04/400/300" width="400" height="300" loading="lazy" alt="历史小说《剑起青芜》封面：古城墙与残旗">
+            <div class="bc-body">
+              <span class="bc-type">历史架空</span>
+              <h3 class="bc-title">剑起青芜</h3>
+              <p class="bc-desc">边镇小吏卷入粮道贪腐案，一路做到中枢。权谋线清楚，人物动机立得住，作者在章末附了考据说明，喜欢查证的读者可以对照看。</p>
+              <div class="bc-tags"><span class="tag">权谋</span><span class="tag">边镇</span><span class="tag">考据向</span></div>
+              <div class="bc-meta"><span>完本 · 142 万字</span><span><b>9.3</b> 分</span></div>
+            </div>
+          </article>
+
+          <article class="book-card">
+            <img src="https://picsum.photos/seed/gpxs-kehuan05/400/300" width="400" height="300" loading="lazy" alt="科幻小说《冷却纪元》封面：冰封城市与天线塔">
+            <div class="bc-body">
+              <span class="bc-type">科幻末世</span>
+              <h3 class="bc-title">冷却纪元</h3>
+              <p class="bc-desc">地表降温后人类迁入地下城，主角是负责维修温控管网的技工。硬设定密度高，前 10 章有一张手绘管网图，读起来像工程日志。</p>
+              <div class="bc-tags"><span class="tag">硬科幻</span><span class="tag">生存</span><span class="tag">工程流</span></div>
+              <div class="bc-meta"><span>连载 · 第 74 章</span><span><b>8.8</b> 分</span></div>
+            </div>
+          </article>
+
+          <article class="book-card">
+            <img src="https://picsum.photos/seed/gpxs-xuanyi06/400/300" width="400" height="300" loading="lazy" alt="悬疑小说《第十三次回访》封面：走廊尽头的房门">
+            <div class="bc-body">
+              <span class="bc-type">悬疑推理</span>
+              <h3 class="bc-title">第十三次回访</h3>
+              <p class="bc-desc">心理咨询师记录里出现同一个人十三次，每次身份都不同。单章信息量大，作者习惯把线索藏在对话停顿里，适合做笔记读。</p>
+              <div class="bc-tags"><span class="tag">心理悬疑</span><span class="tag">线索流</span><span class="tag">反转</span></div>
+              <div class="bc-meta"><span>连载 · 第 41 章</span><span><b>9.0</b> 分</span></div>
+            </div>
+          </article>
+
+          <article class="book-card">
+            <img src="https://picsum.photos/seed/gpxs-wuxia07/400/300" width="400" height="300" loading="lazy" alt="仙侠小说《听雪楼外楼》封面：雪中楼阁与长剑">
+            <div class="bc-body">
+              <span class="bc-type">武侠仙侠</span>
+              <h3 class="bc-title">听雪楼外楼</h3>
+              <p class="bc-desc">武侠底子加轻仙侠设定，主线是替师门追一笔三十年前的旧账。打斗写得干净，感情线克制，篇幅不长适合一口气读完。</p>
+              <div class="bc-tags"><span class="tag">武侠</span><span class="tag">师门旧案</span><span class="tag">短篇</span></div>
+              <div class="bc-meta"><span>完本 · 46 万字</span><span><b>8.6</b> 分</span></div>
+            </div>
+          </article>
+
+          <article class="book-card">
+            <img src="https://picsum.photos/seed/gpxs-qingxiaoshuo08/400/300" width="400" height="300" loading="lazy" alt="轻小说《便利店打烊之后》封面：深夜便利店灯光">
+            <div class="bc-body">
+              <span class="bc-type">轻小说</span>
+              <h3 class="bc-title">便利店打烊之后</h3>
+              <p class="bc-desc">夜班店员接待的客人各有来处，每章一个独立故事，末尾用一条暗线串起来。篇幅短、单章 15 分钟能读完，通勤看很合适。</p>
+              <div class="bc-tags"><span class="tag">单元剧</span><span class="tag">治愈</span><span class="tag">短章</span></div>
+              <div class="bc-meta"><span>连载 · 第 63 章</span><span><b>8.4</b> 分</span></div>
+            </div>
+          </article>
+
+          <article class="book-card">
+            <img src="https://picsum.photos/seed/gpxs-wuxianliu09/400/300" width="400" height="300" loading="lazy" alt="无限流小说《副本结算日》封面：钟表与传送门">
+            <div class="bc-body">
+              <span class="bc-type">无限流</span>
+              <h3 class="bc-title">副本结算日</h3>
+              <p class="bc-desc">每月最后一天结算积分，积分不足者被抹除。规则写得很清楚，作者会公开每关的通关逻辑，喜欢推演的读者能自己先算一遍。</p>
+              <div class="bc-tags"><span class="tag">规则流</span><span class="tag">推演</span><span class="tag">群像</span></div>
+              <div class="bc-meta"><span>连载 · 第 92 章</span><span><b>9.2</b> 分</span></div>
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+      <!-- 3. 最新更新 -->
+      <section class="block" id="latest">
+        <div class="block-head">
+          <h2>最新更新与追更动态</h2>
+          <span class="sub">11 月 29 日 06:00 统计</span>
+        </div>
+        <ul class="feed">
+          <li><span class="fi-name"><a href="#featured">雾港夜航</a></span><span class="fi-note">第 26 章「灯语」上线，主角首次与守岛人正面交谈</span><span class="fi-time">06:12</span></li>
+          <li><span class="fi-name"><a href="#featured">旧城第七码头</a></span><span class="fi-note">第 118 章更新，第七码头登记簿出现一页空白</span><span class="fi-time">05:48</span></li>
+          <li><span class="fi-name"><a href="#featured">第十三次回访</a></span><span class="fi-note">第 41 章放出，附作者手记说明时间线排布</span><span class="fi-time">05:20</span></li>
+          <li><span class="fi-name"><a href="#featured">冷却纪元</a></span><span class="fi-note">第 74 章更新，管网图版本更新至 v3</span><span class="fi-time">04:55</span></li>
+          <li><span class="fi-name">剑起青芜</span><span class="fi-note"><span class="pill">完本</span>番外「青芜杂记」三篇一次放出</span><span class="fi-time">04:30</span></li>
+          <li><span class="fi-name">副本结算日</span><span class="fi-note">第 92 章更新，公开第六关通关推演过程</span><span class="fi-time">03:58</span></li>
+          <li><span class="fi-name">便利店打烊之后</span><span class="fi-note">第 63 章上线，暗线人物第二次露面</span><span class="fi-time">02:40</span></li>
+          <li><span class="fi-name">晚风不许迟到</span><span class="fi-note"><span class="pill">完本</span>作者发布完结感言与番外投票结果</span><span class="fi-time">昨日 23:15</span></li>
+          <li><span class="fi-name">听雪楼外楼</span><span class="fi-note"><span class="pill">完本</span>精修版上线，修订 41 处细节</span><span class="fi-time">昨日 21:36</span></li>
+          <li><span class="fi-name">长夜书院录</span><span class="fi-note">新书首发，前 12 章一次放出，书院群像设定</span><span class="fi-time">昨日 20:02</span></li>
+          <li><span class="fi-name">山海食肆</span><span class="fi-note">第 9 章更新，本周起改为隔日更</span><span class="fi-time">昨日 18:44</span></li>
+          <li><span class="fi-name">北境邮差</span><span class="fi-note">停更 3 个月后恢复，作者说明取材周期</span><span class="fi-time">昨日 16:10</span></li>
+        </ul>
+      </section>
+
+      <!-- 4. 分类入口 -->
+      <section class="block" id="category">
+        <div class="block-head">
+          <h2>分类频道入口</h2>
+          <span class="sub">按题材找书，共 8 个频道</span>
+        </div>
+        <div class="cat-grid">
+          <a class="cat-item" href="#featured"><b>玄幻奇幻</b><span>世界观设定、境界升级、异大陆冒险</span></a>
+          <a class="cat-item" href="#featured"><b>都市异闻</b><span>市井怪谈、职场超自然、单元故事</span></a>
+          <a class="cat-item" href="#featured"><b>言情婚恋</b><span>久别重逢、现实向、双视角关系推进</span></a>
+          <a class="cat-item" href="#featured"><b>历史架空</b><span>权谋、边镇、考据附注、官场线</span></a>
+          <a class="cat-item" href="#featured"><b>科幻末世</b><span>硬设定、生存策略、工程流叙事</span></a>
+          <a class="cat-item" href="#featured"><b>悬疑推理</b><span>心理悬疑、线索闭环、多层反转</span></a>
+          <a class="cat-item" href="#featured"><b>武侠仙侠</b><span>师门旧案、轻仙侠、短篇快读</span></a>
+          <a class="cat-item" href="#featured"><b>轻小说</b><span>短章单元剧、治愈日常、通勤可读</span></a>
+        </div>
+      </section>
+
+      <!-- 5. 深度解析 -->
+      <section class="block" id="deep">
+        <div class="block-head">
+          <h2>深度解析：怎么判断一本连载值不值得追</h2>
+          <span class="sub">以玄幻、悬疑、言情三类为例</span>
+        </div>
+        <div class="deep">
+          <h3>玄幻看“规则是否自洽”，而不是看字数</h3>
+          <p>玄幻奇幻最容易出现的问题是设定越写越乱：前期说境界九层，写到两百章冒出第十层；前文说灵力不可外借，后面随便传功。<strong>《雾港夜航》</strong>之所以口碑稳，是因为作者在第 8 章就把“灯语”这一规则的边界写死，之后每次使用都遵守同一套限制。判断方法很简单：读到第 30 章左右，回头翻前 10 章，看有没有互相矛盾的设定。</p>
+          <ul>
+            <li>升级体系是否在开篇 20 章内讲清层级与代价</li>
+            <li>主角的金手指有没有明确上限，用完是否需要恢复</li>
+            <li>配角是否只在需要时出现，还是有独立动机</li>
+          </ul>
+
+          <h3>悬疑看“伏笔回收率”，前 50 章是关键窗口</h3>
+          <p><strong>第十三次回访</strong>这类心理悬疑，单章 3000 字里塞的线索多，读者中途容易跟丢。实用的判断标准是伏笔回收率：作者在第 50 章前至少要回收 60% 的小线索，否则容易变成只挖坑不填。这本书的做法是每 8 章做一次小结，把已回收与未回收的线索各列一遍，读者可以对照。</p>
+          <div class="quote">悬疑类更新普遍偏慢，单章信息量大的作品追更体验反而更好——等一周，读一章，正好消化。</div>
+
+          <h3>言情看“冲突来源”，生活流和狗血流差别很大</h3>
+          <p>言情婚恋内部差异极大。<strong>《晚风不许迟到》</strong>属于生活流，冲突来自两个人的时间表与职业属性，男方急诊科排班导致见面频率低，这类矛盾真实但推进慢；另一类依赖误会、豪门、替身等强设定，节奏快但可信度低。选之前先看前 10 章的冲突是什么来源，能接受再往下读，比看榜单分数更准。</p>
+
+          <h3>历史与科幻：先看作者有没有“资料页”</h3>
+          <p>历史架空和科幻末世对设定严谨度要求高。<strong>《剑起青芜》</strong>每章末尾附考据说明，<strong>《冷却纪元》</strong>提供管网图版本更新，这类“资料页”本身就是质量信号：愿意花时间整理设定的作者，通常不会在关键情节上糊弄。反过来，如果一本历史文前 30 章没有任何地理、官职、年代的交代，阅读时需要留意后续崩设定的风险。</p>
+        </div>
+      </section>
+
+      <!-- 6. 阅读路径 -->
+      <section class="block" id="guide">
+        <div class="block-head">
+          <h2>阅读路径：从哪一本开始，怎么比</h2>
+          <span class="sub">四步筛选法</span>
+        </div>
+        <div class="steps">
+          <div class="step">
+            <span class="step-n">1</span>
+            <div>
+              <h4>先定单次阅读时长</h4>
+              <p>通勤 15 分钟选轻小说短章，如《便利店打烊之后》；睡前 1 小时选都市异闻或言情，单章 3000 字刚好；周末整块时间再进玄幻、历史这类需要连续记忆设定的大长篇。</p>
+            </div>
+          </div>
+          <div class="step">
+            <span class="step-n">2</span>
+            <div>
+              <h4>用前 10 章做“弃书测试”</h4>
+              <p>前 10 章看三件事：主线目标是否明确、主角有没有做出选择、文风是否读得下去。三件事缺两件就可以放掉，不用因为榜单排名硬撑。</p>
+            </div>
+          </div>
+          <div class="step">
+            <span class="step-n">3</span>
+            <div>
+              <h4>比对更新频率与自身追更习惯</h4>
+              <p>日更两章的玄幻适合每天固定看；隔日更的悬疑更适合攒一周读一次。停更三个月以上的作品，先读已发布部分，不必等。</p>
+            </div>
+          </div>
+          <div class="step">
+            <span class="step-n">4</span>
+            <div>
+              <h4>同类作品横向对照</h4>
+              <p>同题材选两三本一起读前 20 章，比较设定清晰度、配角厚度、章末钩子强度，差异会非常直观，比单看评分可靠。</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. FAQ -->
+      <section class="block" id="faq">
+        <div class="block-head">
+          <h2>常见问题</h2>
+          <span class="sub">6 个读者高频提问</span>
+        </div>
+        <div class="faq">
+          <details open>
+            <summary>网络小说一般多久更新一次？</summary>
+            <div class="ans">玄幻、都市类日更一章到两章最常见，单章 2500—3500 字；言情多为日更一章，周末加更；悬疑推理更新偏慢，常见隔日更或周更。遇到作者标注“隔日更”“周更”，按标注节奏安排阅读即可，不必每天刷。</div>
+          </details>
+          <details>
+            <summary>完本和连载该怎么选？</summary>
+            <div class="ans">想一次读完、不想被打断，选完本，如《剑起青芜》142 万字、《听雪楼外楼》46 万字；想跟着社区一起猜走向、参与讨论，选连载。连载的风险是可能断更，建议先看作者过往作品是否完结过。</div>
+          </details>
+          <details>
+            <summary>第一次接触网络小说，从哪一本开始比较好？</summary>
+            <div class="ans">从篇幅短、设定简单的开始。《便利店打烊之后》单章 15 分钟可读完，《晚风不许迟到》68 万字完本、生活流冲突不复杂，这两本对新手友好。直接进 300 万字以上的大长篇容易在设定上迷路。</div>
+          </details>
+          <details>
+            <summary>玄幻和仙侠有什么区别？</summary>
+            <div class="ans">玄幻偏自创世界观与境界体系，地名、种族、力量来源多为原创设定；仙侠更多借用道教、剑修、门派等传统元素，讲究师承与因果。前者看设定推演，后者看人物关系与江湖气。</div>
+          </details>
+          <details>
+            <summary>无限流和末世文的评判标准一样吗？</summary>
+            <div class="ans">不完全一样。无限流核心是规则是否清晰、通关逻辑能否自洽推演，比如《副本结算日》会公开每关推演过程；末世文更看重资源与生存策略的合理性，以及社会秩序崩解后的群像描写。</div>
+          </details>
+          <details>
+            <summary>一本书看到一半读不下去，要不要硬撑？</summary>
+            <div class="ans">不建议硬撑。读完前 10 章仍觉得节奏拖、人物动机不清，可以直接换。真正值得读的作品通常在第 10 章前就给出明确的主线目标和一次有效冲突。</div>
+          </details>
+        </div>
+      </section>
+
+      <!-- 8. 用户评论 -->
+      <section class="block" id="comments">
+        <div class="block-head">
+          <h2>读者评论</h2>
+          <span class="sub">16 条 · 来自书评区</span>
+        </div>
+        <div class="cmt-grid">
+
+          <div class="cmt">
+            <div class="cmt-top"><span class="avatar" style="background:#1f7a4d">雾</span><span class="cmt-name">雾里看灯</span><span class="cmt-on">雾港夜航</span></div>
+            <p><span class="stars">★★★★★</span> 第 26 章的灯语设定终于讲透了，回头翻第 8 章发现作者早就埋了限制条件，这种自洽感很少见。</p>
+          </div>
+
+          <div class="cmt">
+            <div class="cmt-top"><span class="avatar" style="background:#c8552b">码</span><span class="cmt-name">码头老陈</span><span class="cmt-on">旧城第七码头</span></div>
+            <p><span class="stars">★★★★☆</span> 市井味写得真，拆迁办那段像在看纪录片。就是单元故事之间衔接有点松，偶尔会跳着看。</p>
+          </div>
+
+          <div class="cmt">
+            <div class="cmt-top"><span class="avatar" style="background:#b8891f">晚</span><span class="cmt-name">晚风读者</span><span class="cmt-on">晚风不许迟到</span></div>
+            <p><span class="stars">★★★★★</span> 完本一口气读完，冲突全靠排班表这点很真实，没有强行误会，看完反而有点怅然。</p>
+          </div>
+
+          <div class="cmt">
+            <div class="cmt-top"><span class="avatar" style="background:#2c6d8c">青</span><span class="cmt-name">青芜旧客</span><span class="cmt-on">剑起青芜</span></div>
+            <p><span class="stars">★★★★★</span> 章末考据是加分项，粮道那段我照着注释去查了资料，作者是真的翻过书。</p>
+          </div>
+
+          <div class="cmt">
+            <div class="cmt-top"><span class="avatar" style="background:#7b5ea7">冷</span><span class="cmt-name">冷却工段</span><span class="cmt-on">冷却纪元</span></div>
+            <p><span class="stars">★★★★☆</span> 管网图 v3 更新后清楚多了。硬设定读起来累，但撑过前 20 章会越来越顺。</p>
+          </div>
+
+          <div class="cmt">
+            <div class="cmt-top"><span class="avatar" style="background:#a8441f">回</span><span class="cmt-name">回访记录员</span><span class="cmt-on">第十三次回访</span></div>
+            <p><span class="stars">★★★★★</span> 每 8 章的小结太有用了，不然我真的会跟丢时间线。作者手记建议一起看。</p>
+          </div>
+
+          <div class="cmt">
+            <div class="cmt-top"><span class="avatar" style="background:#1f7a4d">副</span><span class="cmt-name">副本一号</span><span class="cmt-on">副本结算日</span></div>
+            <p><span class="stars">★★★★★</span> 公开推演过程这一点很良心，第六关我自己先算了一遍，虽然算错了但过程很有意思。</p>
+          </div>
+
+          <div class="cmt">
+            <div class="cmt-top"><span class="avatar" style="background:#8c6d2c">雪</span><span class="cmt-name">听雪不眠</span><span class="cmt-on">听雪楼外楼</span></div>
+            <p><span class="stars">★★★★☆</span> 打斗干净利落，感情线克制得刚好。46 万字两天读完，篇幅舒服。</p>
+          </div>
+
+          <div class="cmt">
+            <div class="cmt-top"><span class="avatar" style="background:#3d7a5c">便</span><span class="cmt-name">夜班阿七</span><span class="cmt-on">便利店打烊之后</span></div>
+            <p><span class="stars">★★★★☆</span> 通勤看刚好一章，治愈但不腻。暗线人物第二次露面后开始好奇整体结构了。</p>
+          </div>
+
+          <div class="cmt">
+            <div class="cmt-top"><span class="avatar" style="background:#7b5ea7">书</span><span class="cmt-name">书院扫地僧</span><span class="cmt-on">长夜书院录</span></div>
+            <p><span class="stars">★★★★☆</span> 新书前 12 章一次放出很爽，群像设定挺扎实，就是人物有点多，前几章要记名字。</p>
+          </div>
+
+          <div class="cmt">
+            <div class="cmt-top"><span class="avatar" style="background:#c8552b">食</span><span class="cmt-name">山海食客</span><span class="cmt-on">山海食肆</span></div>
+            <p><span class="stars">★★★☆☆</span> 改隔日更之后节奏慢下来了，内容还是不错的，就是等更有点难受。</p>
+          </div>
+
+          <div class="cmt">
+            <div class="cmt-top"><span class="avatar" style="background:#2c6d8c">邮</span><span class="cmt-name">北境邮差粉</span><span class="cmt-on">北境邮差</span></div>
+            <p><span class="stars">★★★★☆</span> 停更三个月终于恢复，作者说去采风了，新章节的地貌描写确实比之前细。</p>
+          </div>
+
+          <div class="cmt">
+            <div class="cmt-top"><span class="avatar" style="background:#8c6d2c">玄</span><span class="cmt-name">玄门小卒</span><span class="cmt-on">玄幻奇幻</span></div>
+            <p><span class="stars">★★★★☆</span> 玄幻频道最近完本质量在涨，中短篇多起来了，不用动辄追三百万字，这点很友好。</p>
+          </div>
+
+          <div class="cmt">
+            <div class="cmt-top"><span class="avatar" style="background:#a8441f">推</span><span class="cmt-name">推理不推理</span><span class="cmt-on">悬疑推理</span></div>
+            <p><span class="stars">★★★★★</span> 悬疑类更新慢是真的，但攒一周读一次体验反而更好，单章信息量太大，天天更反而消化不了。</p>
+          </div>
+
+          <div class="cmt">
+            <div class="cmt-top"><span class="avatar" style="background:#3d7a5c">双</span><span class="cmt-name">双视角读者</span><span class="cmt-on">言情婚恋</span></div>
+            <p><span class="stars">★★★★☆</span> 言情频道双视角的作品变多了，能看到双方心理活动，比单视角少了很多误会强行推进。</p>
+          </div>
+
+          <div class="cmt">
+            <div class="cmt-top"><span class="avatar" style="background:#1f7a4d">排</span><span class="cmt-name">追更排班表</span><span class="cmt-on">阅读习惯</span></div>
+            <p><span class="stars">★★★☆☆</span> 建议榜单能加个更新频率筛选，我这种只追日更的人，翻到隔日更的书会有点浪费感情。</p>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- 9. 相关资讯 -->
+      <section class="block" id="news">
+        <div class="block-head">
+          <h2>相关资讯</h2>
+          <span class="sub">6 条 · 11 月书圈动态</span>
+        </div>
+        <ul class="news">
+          <li>
+            <img src="https://picsum.photos/seed/gpxs-news01/600/400" width="600" height="400" loading="lazy" alt="中短篇完本作品集中上架的书架示意">
+            <div class="n-body">
+              <h4><a href="#featured">中短篇完本集中上架，60—120 万字成为新书主流篇幅</a></h4>
+              <div class="n-date">2026-11-27</div>
+              <p>11 月下半月完结作品里，60—120 万字区间占比明显上升，作者普遍在完结后一次性放出番外，追更压力下降。</p>
+            </div>
+          </li>
+          <li>
+            <img src="https://picsum.photos/seed/gpxs-news02/600/400" width="600" height="400" loading="lazy" alt="无限流副本推演笔记与表格">
+            <div class="n-body">
+              <h4><a href="#featured">《副本结算日》公开通关推演，读者自发整理规则表</a></h4>
+              <div class="n-date">2026-11-25</div>
+              <p>作者在更新说明中放出第六关完整推演，书评区出现多份读者整理的通关规则表，形成讨论热度。</p>
+            </div>
+          </li>
+          <li>
+            <img src="https://picsum.photos/seed/gpxs-news03/600/400" width="600" height="400" loading="lazy" alt="历史小说考据注释页面">
+            <div class="n-body">
+              <h4><a href="#featured">历史架空频道查考据风气上升，多本作品附章末注释</a></h4>
+              <div class="n-date">2026-11-22</div>
+              <p>《剑起青芜》带动的考据注释做法被多本同频道新书采用，读者开始习惯对照注释读权谋线。</p>
+            </div>
+          </li>
+          <li>
+            <img src="https://picsum.photos/seed/gpxs-news04/600/400" width="600" height="400" loading="lazy" alt="悬疑小说时间线整理笔记">
+            <div class="n-body">
+              <h4><a href="#featured">心理悬疑《第十三次回访》更新节奏调整，改为周更双章</a></h4>
+              <div class="n-date">2026-11-19</div>
+              <p>作者说明为保证线索排布准确，由隔日更改成每周双章连发，书评区多数读者表示理解。</p>
+            </div>
+          </li>
+          <li>
+            <img src="https://picsum.photos/seed/gpxs-news05/600/400" width="600" height="400" loading="lazy" alt="停更作品恢复更新的公告界面">
+            <div class="n-body">
+              <h4><a href="#featured">《北境邮差》停更三月后恢复，作者说明采风周期</a></h4>
+              <div class="n-date">2026-11-16</div>
+              <p>恢复更新后地貌描写细化，作者在说明中提到取材路线，读者评论集中在“等得值”。</p>
+            </div>
+          </li>
+          <li>
+            <img src="https://picsum.photos/seed/gpxs-news06/600/400" width="600" height="400" loading="lazy" alt="都市异闻单元剧结构示意图">
+            <div class="n-body">
+              <h4><a href="#featured">都市异闻单元剧结构回流，短章独立故事更受通勤读者欢迎</a></h4>
+              <div class="n-date">2026-11-12</div>
+              <p>单章可独立成篇、末尾用暗线串联的结构在 11 月新书中增多，读者反馈集中在“随时能放下”。</p>
+            </div>
+          </li>
+        </ul>
+      </section>
+
+      <!-- 10. 相关推荐 -->
+      <section class="block" id="related">
+        <div class="block-head">
+          <h2>相关推荐方向</h2>
+          <span class="sub">延伸阅读与同类题材</span>
+        </div>
+        <div class="rel-tags">
+          <a href="#featured">规则流无限文</a>
+          <a href="#featured">市井怪谈单元剧</a>
+          <a href="#featured">生活流言情完本</a>
+          <a href="#featured">边镇权谋历史</a>
+          <a href="#featured">工程流末世</a>
+          <a href="#featured">心理悬疑线索流</a>
+          <a href="#featured">轻仙侠短篇</a>
+          <a href="#deep">前 10 章弃书测试法</a>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- 右：辅助栏 -->
+    <aside class="aside-col" aria-label="辅助信息">
+      <div class="stick-side">
+
+        <div class="side-card">
+          <div class="aside-h" id="rank">完本榜 · 11/29</div>
+          <ul class="rank">
+            <li><span class="rk">1</span><span class="rk-name">剑起青芜</span><span class="rk-bar"><i style="width:96%"></i></span><span class="rk-score">9.3</span></li>
+            <li><span class="rk">2</span><span class="rk-name">晚风不许迟到</span><span class="rk-bar"><i style="width:92%"></i></span><span class="rk-score">8.9</span></li>
+            <li><span class="rk">3</span><span class="rk-name">听雪楼外楼</span><span class="rk-bar"><i style="width:89%"></i></span><span class="rk-score">8.6</span></li>
+            <li><span class="rk">4</span><span class="rk-name">长夜书院录</span><span class="rk-bar"><i style="width:86%"></i></span><span class="rk-score">8.5</span></li>
+            <li><span class="rk">5</span><span class="rk-name">山海食肆</span><span class="rk-bar"><i style="width:82%"></i></span><span class="rk-score">8.3</span></li>
+            <li><span class="rk">6</span><span class="rk-name">北境邮差</span><span class="rk-bar"><i style="width:79%"></i></span><span class="rk-score">8.2</span></li>
+          </ul>
+        </div>
+
+        <div class="side-card">
+          <div class="aside-h">追更热度</div>
+          <div class="aside-body">
+            <ul class="mini-list">
+              <li><span class="hot-num top">1</span><a href="#featured">雾港夜航</a><span class="m-note">第 26 章 · 评论 412</span></li>
+              <li><span class="hot-num top">2</span><a href="#featured">副本结算日</a><span class="m-note">第 92 章 · 评论 388</span></li>
+              <li><span class="hot-num top">3</span><a href="#featured">第十三次回访</a><span class="m-note">第 41 章 · 评论 305</span></li>
+              <li><span class="hot-num">4</span><a href="#featured">旧城第七码头</a><span class="m-note">第 118 章 · 评论 271</span></li>
+              <li><span class="hot-num">5</span><a href="#featured">冷却纪元</a><span class="m-note">第 74 章 · 评论 190</span></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="side-card">
+          <div class="aside-h">作者动态</div>
+          <div class="author-card">
+            <span class="author-av" style="background:#1f7a4d">灯</span>
+            <div><b>灯下写海</b><span>《雾港夜航》作者 · 已完结 2 本</span></div>
+          </div>
+          <div class="author-card">
+            <span class="author-av" style="background:#c8552b">老</span>
+            <div><b>码头老陈</b><span>《旧城第七码头》作者 · 单元剧写手</span></div>
+          </div>
+          <div class="author-card">
+            <span class="author-av" style="background:#7b5ea7">回</span>
+            <div><b>回访者</b><span>《第十三次回访》作者 · 心理学背景</span></div>
+          </div>
+          <div class="author-card">
+            <span class="author-av" style="background:#b8891f">青</span>
+            <div><b>青芜旧史</b><span>《剑起青芜》作者 · 考据向历史</span></div>
+          </div>
+        </div>
+
+        <div class="side-card">
+          <div class="aside-h">阅读提示</div>
+          <div class="aside-body">
+            <p class="aside-note">关注更新频率与是否完本，比单看评分更能决定追更体验。停更超过三个月且无说明的作品，建议先读已发布部分，不必等更新。</p>
+          </div>
+        </div>
+
+      </div>
+    </aside>
+
+  </div>
+</div>
+
+<!-- 页尾 -->
+<footer class="site-foot">
+  <div class="foot-inner">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <span class="brand-text">瓜皮小说网</span>
+        <p>聚焦玄幻、都市、言情、历史、科幻、悬疑六大频道的中文网络小说阅读站点，提供章节更新、完本榜单、书单推荐与读者评论，帮助读者判断一本连载是否值得追下去。</p>
+      </div>
+      <div class="foot-col">
+        <h5>频道</h5>
+        <ul>
+          <li><a href="#category">玄幻奇幻</a></li>
+          <li><a href="#category">都市异闻</a></li>
+          <li><a href="#category">言情婚恋</a></li>
+          <li><a href="#category">历史架空</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h5>找书</h5>
+        <ul>
+          <li><a href="#featured">本周精选</a></li>
+          <li><a href="#latest">最新更新</a></li>
+          <li><a href="#rank">完本榜</a></li>
+          <li><a href="#related">相关推荐</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h5>阅读参考</h5>
+        <ul>
+          <li><a href="#deep">深度解析</a></li>
+          <li><a href="#guide">阅读路径</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#comments">读者评论</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <p>© 2026 瓜皮小说网 · 本站书目、评分与更新数据为示例内容，版权归原作者所有</p>
+      <div class="fb-links">
+        <a href="#overview">站内概览</a>
+        <a href="#news">相关资讯</a>
+        <a href="#top">回到顶部</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  "use strict";
+  var input = document.getElementById('siteSearch');
+  var panel = document.getElementById('searchPanel');
+  if(!input || !panel) return;
+
+  /* 本地可见内容索引：书名、类型、作者、评论关键词 */
+  var data = [
+    {t:'雾港夜航', c:'玄幻奇幻 · 连载第 26 章 · 9.1 分', h:'#featured'},
+    {t:'旧城第七码头', c:'都市异闻 · 连载第 118 章 · 8.7 分', h:'#featured'},
+    {t:'晚风不许迟到', c:'言情婚恋 · 完本 68 万字 · 8.9 分', h:'#featured'},
+    {t:'剑起青芜', c:'历史架空 · 完本 142 万字 · 9.3 分', h:'#featured'},
+    {t:'冷却纪元', c:'科幻末世 · 连载第 74 章 · 8.8 分', h:'#featured'},
+    {t:'第十三次回访', c:'悬疑推理 · 连载第 41 章 · 9.0 分', h:'#featured'},
+    {t:'听雪楼外楼', c:'武侠仙侠 · 完本 46 万字 · 8.6 分', h:'#featured'},
+    {t:'便利店打烊之后', c:'轻小说 · 连载第 63 章 · 8.4 分', h:'#featured'},
+    {t:'副本结算日', c:'无限流 · 连载第 92 章 · 9.2 分', h:'#featured'},
+    {t:'长夜书院录', c:'玄幻奇幻 · 新书首发 · 群像设定', h:'#latest'},
+    {t:'山海食肆', c:'都市异闻 · 第 9 章 · 隔日更', h:'#latest'},
+    {t:'北境邮差', c:'历史架空 · 恢复更新', h:'#latest'},
+    {t:'玄幻奇幻', c:'分类频道 · 世界观与境界升级', h:'#category'},
+    {t:'都市异闻', c:'分类频道 · 市井怪谈与单元剧', h:'#category'},
+    {t:'言情婚恋', c:'分类频道 · 久别重逢与生活流', h:'#category'},
+    {t:'历史架空', c:'分类频道 · 权谋与考据', h:'#category'},
+    {t:'科幻末世', c:'分类频道 · 硬设定与生存', h:'#category'},
+    {t:'悬疑推理', c:'分类频道 · 线索闭环与反转', h:'#category'},
+    {t:'武侠仙侠', c:'分类频道 · 师门旧案与轻仙侠', h:'#category'},
+    {t:'轻小说', c:'分类频道 · 短章与治愈日常', h:'#category'},
+    {t:'灯下写海', c:'作者 · 《雾港夜航》', h:'#featured'},
+    {t:'码头老陈', c:'作者 · 《旧城第七码头》', h:'#featured'},
+    {t:'回访者', c:'作者 · 《第十三次回访》', h:'#featured'},
+    {t:'青芜旧史', c:'作者 · 《剑起青芜》', h:'#featured'},
+    {t:'完本榜', c:'榜单 · 11 月 29 日更新', h:'#rank'},
+    {t:'弃书测试', c:'阅读路径 · 前 10 章判断法', h:'#guide'},
+    {t:'伏笔回收率', c:'深度解析 · 悬疑阅读判断', h:'#deep'},
+    {t:'更新频率', c:'常见问答 · 各类型更新节奏', h:'#faq'}
+  ];
+
+  function esc(s){
+    return s.replace(/[&<>"]/g, function(m){
+      return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m];
+    });
+  }
+  function render(q){
+    var key = q.trim().toLowerCase();
+    if(!key){
+      panel.classList.remove('open');
+      panel.innerHTML = '';
+      return;
+    }
+    var hits = data.filter(function(d){
+      return d.t.toLowerCase().indexOf(key) > -1 || d.c.toLowerCase().indexOf(key) > -1;
+    }).slice(0, 8);
+
+    if(!hits.length){
+      panel.innerHTML = '<div class="sp-empty">没有找到与「' + esc(q.trim()) + '」相关的书目或频道</div>';
+      panel.classList.add('open');
+      return;
+    }
+    panel.innerHTML = hits.map(function(d){
+      return '<a href="' + d.h + '"><mark>' + esc(d.t) + '</mark><span>' + esc(d.c) + '</span></a>';
+    }).join('');
+    panel.classList.add('open');
+  }
+
+  var timer;
+  input.addEventListener('input', function(){
+    clearTimeout(timer);
+    var v = input.value;
+    timer = setTimeout(function(){ render(v); }, 120);
+  });
+  input.addEventListener('focus', function(){
+    if(input.value.trim()) render(input.value);
+  });
+  input.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){
+      panel.classList.remove('open');
+      input.blur();
+    }
+    if(e.key === 'Enter'){
+      var first = panel.querySelector('a');
+      if(first){ window.location.hash = first.getAttribute('href'); panel.classList.remove('open'); }
+      else { render(input.value); }
+    }
+  });
+  document.addEventListener('click', function(e){
+    if(!e.target.closest('.search-box')) panel.classList.remove('open');
+  });
+  panel.addEventListener('click', function(e){
+    if(e.target.closest('a')) panel.classList.remove('open');
+  });
+})();
+</script>
+</body>
+              </html>
